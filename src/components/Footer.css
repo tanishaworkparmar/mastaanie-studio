@@ -1,0 +1,144 @@
+.footer {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 64px 0 28px;
+  scroll-margin-top: calc(var(--nav-h) + 12px);
+}
+
+.footer .section-kicker {
+  color: var(--butter);
+}
+
+.footer h2 {
+  color: var(--cream);
+  font-size: clamp(40px, 5vw, 68px);
+  max-width: 10ch;
+}
+
+.footer-intro {
+  margin-bottom: 36px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr 1.15fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.footer-name {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 560;
+  letter-spacing: -0.03em;
+}
+
+.footer-brand p,
+.newsletter p,
+.footer-legal {
+  color: rgba(255, 246, 234, 0.82);
+}
+
+.footer-brand {
+  display: grid;
+  gap: 12px;
+  max-width: 36ch;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+}
+
+.footer a {
+  color: var(--butter);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footer-label {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--butter);
+}
+
+.footer nav ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.newsletter {
+  display: grid;
+  gap: 10px;
+}
+
+.newsletter-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+  padding: 6px;
+  background: var(--paper);
+  border-radius: 999px;
+}
+
+.newsletter input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  padding: 10px 14px;
+  font: inherit;
+}
+
+.newsletter input:focus {
+  outline: none;
+}
+
+.newsletter-row:focus-within {
+  outline: 3px solid var(--coral);
+  outline-offset: 3px;
+}
+
+.newsletter-thanks {
+  margin-top: 8px;
+  padding: 16px;
+  border-radius: 18px;
+  background: rgba(255, 225, 74, 0.14);
+  color: var(--cream) !important;
+}
+
+.footer-legal {
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 246, 234, 0.16);
+  font-size: 14px;
+}
+
+@media (hover: hover) {
+  .footer a:hover {
+    color: white;
+  }
+}
+
+@media (max-width: 800px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .newsletter-row {
+    flex-direction: column;
+    border-radius: 22px;
+  }
+
+  .newsletter .button {
+    width: 100%;
+  }
+}
